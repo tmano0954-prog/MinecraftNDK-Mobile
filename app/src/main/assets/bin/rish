@@ -1,0 +1,15 @@
+#!/system/bin/sh
+set -e
+
+REAL_RISH_SH="${MCNDK_RISH_SH:-$HOME/.local/share/mcndk/rish.sh}"
+REAL_RISH_DEX="${MCNDK_RISH_DEX:-$HOME/.local/share/mcndk/rish_shizuku.dex}"
+
+if [ -f "$REAL_RISH_SH" ] && [ -f "$REAL_RISH_DEX" ]; then
+  export RISH_DEX="$REAL_RISH_DEX"
+  exec /system/bin/sh "$REAL_RISH_SH" "$@"
+fi
+
+echo "[!] Shizuku rish files not found." >&2
+echo "    Export rish.sh and rish_shizuku.dex from Shizuku to $HOME/.local/share/mcndk/," >&2
+echo "    or keep compiled JARs in /storage/emulated/0/MC-NDK/output/." >&2
+exit 1
