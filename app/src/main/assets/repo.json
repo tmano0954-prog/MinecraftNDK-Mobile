@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "toolchains": {
+    "java_pairs": [
+      { "version": "8", "jre_url": "", "jdk_url": "" },
+      { "version": "11", "jre_url": "", "jdk_url": "" },
+      { "version": "17", "jre_url": "", "jdk_url": "" },
+      { "version": "21", "jre_url": "", "jdk_url": "" },
+      { "version": "25", "jre_url": "", "jdk_url": "" }
+    ],
+    "gradle": {
+      "2.14.1": "https://services.gradle.org/distributions/gradle-2.14.1-bin.zip",
+      "4.10.3": "https://services.gradle.org/distributions/gradle-4.10.3-bin.zip",
+      "8.14.3": "https://services.gradle.org/distributions/gradle-8.14.3-bin.zip",
+      "9.2.1": "https://services.gradle.org/distributions/gradle-9.2.1-bin.zip"
+    }
+  },
+  "loaders": {
+    "forge": "",
+    "fabric": "",
+    "neoforge": "",
+    "legacy-fabric": ""
+  }
+}
